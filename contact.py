@@ -137,6 +137,7 @@ def contact_manager(s: list):
         elif kod == "4":
             delete_contact(baza)
         elif kod == "5":
+            print("<<Siz tizimdan chiqdingiz>>")
             break
 
 
